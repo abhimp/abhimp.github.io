@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Abhijit Mondal - Resume</title>
+<style>
+  /* ATS-friendly (single column, real selectable text, standard sans-serif) + clean visual design */
+  :root{
+    --ink:#1a1a1a;
+    --muted:#5b6672;
+    --accent:#123a5e;      /* deep navy */
+    --rule:#c9d2dc;
+    --bullet:#123a5e;
+  }
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  body{
+    font-family:"Calibri","Segoe UI","Helvetica Neue",Arial,sans-serif;
+    font-size:10.3pt;
+    line-height:1.4;
+    color:var(--ink);
+    max-width:800px;
+    margin:0 auto;
+    padding:30px 40px;
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
+  }
+
+  /* Header */
+  header{ border-bottom:2.5px solid var(--accent); padding-bottom:11px; margin-bottom:4px; }
+  h1{ font-size:25pt; font-weight:700; color:var(--accent); letter-spacing:0.3px; line-height:1.05; }
+  .tagline{ font-size:11.5pt; font-weight:600; color:var(--muted); margin-top:3px; }
+  .contact{ font-size:9.3pt; color:var(--muted); margin-top:8px; line-height:1.6; }
+  .contact a{ color:var(--muted); text-decoration:none; }
+  .contact .sep{ color:var(--rule); margin:0 7px; }
+
+  /* Sections */
+  section{ margin-top:15px; }
+  h2{
+    font-size:10.5pt; font-weight:700; color:var(--accent);
+    text-transform:uppercase; letter-spacing:1.4px;
+    padding-bottom:3px; margin-bottom:9px;
+    border-bottom:1px solid var(--rule);
+  }
+
+  /* Jobs */
+  .job{ margin-bottom:12px; }
+  .job:last-child{ margin-bottom:2px; }
+  .row{ display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .company{ font-size:11pt; font-weight:700; color:var(--ink); }
+  .dates{ font-size:9.2pt; color:var(--muted); white-space:nowrap; font-weight:600; }
+  .role{ font-size:10.3pt; font-weight:600; color:var(--accent); font-style:italic; }
+  .loc{ font-size:9.2pt; color:var(--muted); white-space:nowrap; }
+  ul{ list-style:none; margin:5px 0 0 1px; }
+  li{ position:relative; padding-left:13px; margin-bottom:2.5px; }
+  li::before{ content:""; position:absolute; left:0; top:0.55em; width:4px; height:4px; background:var(--bullet); border-radius:50%; }
+
+  /* Summary & skills */
+  p.summary{ color:#33404c; }
+  .skills > div{ margin-bottom:3px; }
+  .skills b{ color:var(--accent); }
+
+  /* Education / publications */
+  .edu{ margin-bottom:7px; }
+  .edu .deg{ font-size:10.5pt; font-weight:700; color:var(--ink); }
+  .edu .sch{ font-size:9.6pt; color:var(--muted); margin-top:1px; }
+  .edu .sch b{ color:#33404c; font-weight:600; }
+  .pub{ padding-left:13px; position:relative; margin-bottom:3px; color:#33404c; }
+  .pub::before{ content:""; position:absolute; left:0; top:0.55em; width:4px; height:4px; background:var(--bullet); border-radius:50%; }
+  .note{ font-size:9pt; color:var(--muted); font-style:italic; margin-top:2px; }
+
+  @media print{
+    @page{ margin:12mm 14mm; }   /* uniform margin on EVERY page (incl. page 2+) */
+    body{ padding:0; max-width:100%; }
+    .job, .edu{ break-inside:avoid; }
+    h2{ break-after:avoid; }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>Abhijit Mondal</h1>
+    <div class="tagline">Senior Engineer | High-Performance Systems &amp; Networking</div>
+    <div class="contact">
+      abhijit.manpur@gmail.com<span class="sep">|</span>+91 9945 205 863<span class="sep">|</span>Hyderabad, India<br>
+      linkedin.com/in/mondalabhijit<span class="sep">|</span>github.com/abhimp<span class="sep">|</span>abhijitmondal.in
+    </div>
+  </header>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <div><b>Core Strengths:</b> Linux Kernel Programming, Networking (TCP/IP), Distributed Systems, Low-Latency &amp; High-Throughput Systems, Full-Stack Development, DevOps</div>
+    <div><b>Languages:</b> C, C++, Go, Java, Python, Bash, SQL, JavaScript, Rust, C#</div>
+    <div><b>Tools &amp; Platforms:</b> Docker, CI/CD, AWS, Make/CMake, Django, Grafana/Graphite, PowerDNS/Route53</div>
+    <div><b>Interfaces &amp; Native:</b> JNI, Ctypes, NAPI, WinRT, Visual C++</div>
+    <div><b>AI &amp; Agentic:</b> CoPilot, Agents, Local Models, AI Workflow Automation, Agentic Coding</div>
+  </section>
+
+  <section>
+    <h2>Work Experience</h2>
+
+    <div class="job">
+      <div class="row"><span class="company">Microsoft</span><span class="dates">December 2025 - Present</span></div>
+      <div class="row"><span class="role">Senior Software Engineer, Windows AI Platform</span><span class="loc">Hyderabad, India</span></div>
+      <ul>
+        <li>Initiated Agency Copilot (unsponsored AI initiative): mobile-accessible developer tooling with session management, MCP-elevated task execution requiring multi-device approval, and cross-device alert system; adopted across the team.</li>
+        <li>Designed a unified notification system for cross-tool, multi-device alert delivery; enabled async multi-task workflows and increased time available for collaboration and planning.</li>
+        <li>Built an AI and deterministic hybrid release pipeline running autonomously end-to-end, paging developers only for approvals; reduced developer engagement to 10%.</li>
+        <li>Led a 3-developer team delivering a live telemetry monitoring system.</li>
+        <li>Implemented a zero-downtime semantic search model migration using dual indexing.</li>
+        <li>Optimized dependency tree and delivery mechanism, reducing model download size by 1GB.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="row"><span class="company">Pinggy</span><span class="dates">April 2025 - November 2025</span></div>
+      <div class="row"><span class="role">Senior Engineer, Core Tunneling Infrastructure</span><span class="loc">Remote, India</span></div>
+      <ul>
+        <li>Implemented zero-downtime live server upgrades, preserving active connections.</li>
+        <li>Dockerized the server for streamlined deployment and cross-OS dependency management.</li>
+        <li>Created a reverse proxy supporting live header manipulation and request replay.</li>
+        <li>Developed a Go-based certificate manager with automated Let's Encrypt issuance and renewal.</li>
+        <li>Integrated DNS-based ACME challenges with Route53 and PowerDNS.</li>
+        <li>Implemented native SDK handling in C++ with Python SDK bindings via Ctypes.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="row"><span class="company">VDX.TV</span><span class="dates">April 2021 - April 2025</span></div>
+      <div class="row"><span class="role">Senior Engineer, Ad Server Infrastructure</span><span class="loc">Remote, India</span></div>
+      <ul>
+        <li>Maintained C-based ad servers handling 1 million requests per second.</li>
+        <li>Designed and developed an IP-to-location service with native bindings in Java, Python, and Node.js.</li>
+        <li>Implemented IPSearchTree for IP lookups, achieving a 10x performance improvement.</li>
+        <li>Implemented realtime bot and crawler detection, reducing false impressions by about 50%.</li>
+        <li>Built a service health monitoring dashboard using Grafana and Graphite, enhancing observability.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="row"><span class="company">Nference</span><span class="dates">February 2021 - March 2021</span></div>
+      <div class="row"><span class="role">Senior Software Engineer, Search Engine</span><span class="loc">Bangalore, India</span></div>
+      <ul>
+        <li>Added a search parameter enhancing result filtering in a C/C++ search service (Protobuf, HTTP/2 load balancing).</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="row"><span class="company">Rovi Corporation</span><span class="dates">October 2012 - July 2015</span></div>
+      <div class="row"><span class="role">Software Engineer, Search Engine</span><span class="loc">Bangalore, India</span></div>
+      <ul>
+        <li>Maintained a C-based search engine handling 10,000+ queries per second per core.</li>
+        <li>Updated the query protocol to enable a new voice command flow in the entertainment space.</li>
+        <li>Optimized memory management and eliminated memory leaks.</li>
+        <li>Developed dynamic lineup handling enabling automatic program scheduling in smart set-top boxes.</li>
+        <li>Designed and implemented language and location based search result filtering.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="row"><span class="company">Citrix</span><span class="dates">August 2012 - October 2012</span></div>
+      <div class="row"><span class="role">Software Engineer, Life Cycle Management</span><span class="loc">Bangalore, India</span></div>
+      <ul>
+        <li>Resolved a user profile migration bug in XenApp (C, Windows).</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="row"><span class="company">TCS Innovation Lab</span><span class="dates">May 2017 - July 2017</span></div>
+      <div class="row"><span class="role">Research Intern</span><span class="loc">Bangalore, India</span></div>
+      <ul>
+        <li>Extended Linux socket APIs to control subflow priority for Multipath TCP.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="edu">
+      <div class="deg">Doctor of Philosophy (PhD), Computer Science &amp; Engineering</div>
+      <div class="sch"><b>Indian Institute of Technology Kharagpur</b><span class="sep"> | </span>2015 - 2021</div>
+    </div>
+    <div class="edu">
+      <div class="deg">Master of Technology (M.Tech), Computer Science &amp; Engineering</div>
+      <div class="sch"><b>Indian Institute of Technology Guwahati</b><span class="sep"> | </span>2010 - 2012<span class="sep"> | </span>GPA 7.61 / 10</div>
+    </div>
+    <div class="edu">
+      <div class="deg">Bachelor of Technology (B.Tech), Computer Science &amp; Engineering</div>
+      <div class="sch"><b>Kalyani Government Engineering College (WBUT)</b><span class="sep"> | </span>2006 - 2010<span class="sep"> | </span>GPA 7.74 / 10</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Research Publications</h2>
+    <div class="pub">System Call Interception for Serverless Isolation  -  ACM SIGCOMM Demos &amp; Posters, 2020.</div>
+    <div class="pub">Federated Adaptive Bitrate Live Streaming  -  ACM SIGCOMM NAI, 2020.</div>
+    <div class="pub">Viewport Adaptive 360-degree Video Streaming  -  TheWebConf (WWW), 2021.</div>
+    <div class="note">Full list: scholar.google.com/citations</div>
+  </section>
+
+  <section>
+    <h2>Conferences Organized</h2>
+    <p>AIMLSystems 2021 (Web Chair), COMSNETS 2019 (Web Chair), MobiCom 2018 (Volunteer), ICPE 2019 (Volunteer), COMSNETS 2020 (Volunteer).</p>
+  </section>
+
+</body>
+</html>
